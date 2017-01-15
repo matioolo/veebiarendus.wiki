@@ -2,8 +2,14 @@ https://veebiarendus.me
 
 Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).
 -- Wordpress one click install digitaloceanist, sellega oli letsencrypt juba peal ja sai https lihtsalt lisada.
+
+***
+
 Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.
 -- lorem ipsum, eemaldatud üleliigseid widgeteid valitud themest.
+
+***
+
 Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.
 --post reading time
 Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.
